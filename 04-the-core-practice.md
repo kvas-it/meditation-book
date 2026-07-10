@@ -5,6 +5,11 @@ move rendered many ways. This part states the move once, gives a worked example
 you can run tonight, and adds only the nuts and bolts you actually need. A reader
 could honestly stop at the end of this part and have a complete practice.
 
+One thing first: before you run anything from this part beyond short sessions,
+read the safety entries in [Part VI](06-troubleshooting.md#is-this-actually-dangerous)
+("Is this actually dangerous?"). The practice is gentle by design, but you should
+know what the edges look like before you go anywhere near them.
+
 ---
 
 ## The one move
@@ -110,7 +115,7 @@ once warned Mark that this framing is too totalizing, crediting the method for g
 that was already yours. He agreed. Hold the deflated reading: the protocol teaches
 a few habits and then gets out of the way.
 
-## Two readings of effortlessness
+## Effortlessness is a signal, not an instruction
 
 You will be tempted to aim at effortlessness directly — to "let go," to "accept."
 Mark warns this backfires into instant resistance.
@@ -150,6 +155,16 @@ button-pushing is not shameful. Finding your way out of it, over tens or hundred
 of hours, simply *is* the practice.
 
 ## Nuts and bolts, kept minimal
+
+**Switching from another practice: no sharp cutovers.** If you arrive here from
+TMI, noting, or another lineage, do not drop the old practice cold. A practice
+[builds scaffolding](https://meditationbook.page/#transitioning-from-other-practices-re-sharp-cutover)
+with each use, and some of that scaffolding has to come down later, benefits kept;
+cut over too sharply and it stays up, gumming things down the line. Interleave old
+and new exploratorily instead — on a timescale of seconds, minutes, days, or
+weeks, whatever feels right — and expect to return to the old practice
+occasionally, often spontaneously, when it is time. Many people should simply keep
+doing roughly what they have been doing, on and off, for a while.
 
 **Posture: cycle everything.** Move through sitting, standing, lying on your back
 and each side, kneeling, walking — eyes open and closed, hard surface and soft,

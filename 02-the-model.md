@@ -115,6 +115,32 @@ in the business of cutting losses, and it does not need to be hurried past the
 mind's own safety checks. Part III builds the entire stance on top of this one
 fact.
 
+## The undoing has an order
+
+One more property of the mechanism matters before the techniques do: the moves are
+not interchangeable, and the [order is load-bearing](https://meditationbook.page/#ordering-matters-order-matters).
+Mark's image is a lock:
+
+> Like each person has a god's-eye-view perfect ordering, million-moves long, ten
+> thousand hour combination lock, and it matters... If someone should do
+> ABABABAB…, then if they do AAAABBBB instead… that won't work. It'll eventually
+> tangle them up.
+
+And the metaphor he reaches for is mechanism, not magic — "gears, bits, steel
+cables, all the way down, and those steel cables can't magically pass through each
+other. There's only one way to unwind the machine." Then he dissolves his own
+model, and the dissolution is part of the instruction: there is no actual
+god's-eye view, no real A and B, and a quarter to half of the real practice is
+surrender — "let it happen" — not top-down sequencing. You cannot precompute your
+order. You discover it by running, one move at a time, which is exactly what the
+core practice in Part IV is shaped to do.
+
+The image buys you a caution and a comfort. The caution: right moves in the wrong
+order tangle, which is why importing a fixed sequence from a book or a lineage can
+hurt even when every individual move in it is sound. The comfort: mistakes are
+budgeted in. Nothing in the lock is a cliff; wrong turns in the thousands are part
+of any real path, and they are recoverable.
+
 ## What balance buys you: proportion
 
 Why aim for a balanced mind rather than a calm one? Mark's
@@ -137,6 +163,32 @@ analogy's later reaches, Mark admits, "drift into unfalsifiable poetry." The
 load-bearing part is the contrast between the trauma loop and the smooth,
 reversible update. That contrast is what proportion means, and proportion, not
 bliss, is the target.
+
+## The deepest debt: cosmology
+
+Where does the oldest, heaviest debt live? Mark's answer names something larger
+than memories and habits. Everyone carries a felt, low-dimensional model of
+*everything* — a [cosmology](https://meditationbook.page/#ok-ness-and-cosmology):
+what the world is, how it ends, what death is, what matters. It is assembled
+bottom-up across a lifetime from childhood, family, religion, science, and science
+fiction — heaven-and-hell material shelved next to multiverse material —
+and it is semi-consistent at best. His claim is that this, more than
+circumstance, is what torments people. Money and health are stressful, but
+underneath them sits what he calls **cosmological shear**: the strain of holding
+mutually contradictory cosmology-components at once. Part of you believes you are
+a being of light; part of you absolutely does not.
+
+Two things follow. First, the target is not detachment. Meditation does not make
+you okay independent of conditions; it makes you, long-run, *well-fit* to
+conditions, and the fittedness is what yields the okayness — "concretely engaged
+wisdom under emptiness," in his phrase, not a step back from the world. Second,
+this is the honest answer to why the practice takes thousands of hours. To stop
+being tortured by the concrete, you often have to refactor the entire felt
+cosmology — a huge, recursive, mostly implicit project, inseparable from
+refactoring perception itself. The far end he describes is unexotic: the concrete
+details of your life get lighter, it becomes safe to not-know, and the weight of
+all that cosmology stops weighing anything — "lighter than a feather." Mountains
+are just mountains again.
 
 ## The mechanism, more speculatively
 

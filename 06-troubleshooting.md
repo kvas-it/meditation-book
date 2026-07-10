@@ -76,6 +76,21 @@ into something better:
 Finding problems faster than you can solve them is, on this view, the road to
 wisdom — not a sign the practice is backfiring.
 
+One version of this deserves its own warning, because it can cost real money and
+real relationships. As sensitivity rises you will notice subtler and subtler
+environmental effects — genuinely; environment matters and is worth experimenting
+with. But you may also interpret some of them
+[superstitiously](https://meditationbook.page/#environment-and-subtlety-more-risks-and-rabbit-hole),
+become convinced that ordinary chronic features of your surroundings are harming
+you, and damage your life optimizing them. One of Mark's collaborators confesses:
+"I blew $200 on that [air quality monitor] and now I wonder about brain damage
+when [someone] lights a scented candle." The skill to learn is telling
+"orthorexia" from being right, and the test is whether the change stays a costless
+choice — open the window or don't, lightly, sometimes useful, never distress — or
+has hardened into rules and worry. Mark's name for the failure is exact:
+
+> now you have n+1 problems before you have n−1 problems.
+
 ## "Weird things are happening in my body"
 
 **Involuntary movements** — jerks, head turns, arching, rocking, vocalizing. Usually
@@ -154,7 +169,58 @@ and the plain fact that most people have no general undo — a new unwanted stat
 take a long time to learn to reverse. This is the deepest reason to go slowly and
 keep a buffer.
 
+**One counterweight to all the lightness.** Nearly everything in this guide says
+go gently, stop early, keep a buffer. Mark adds a warning that
+[cuts the other way](https://meditationbook.page/#better-to-finish-and-smoothly):
+the characteristic danger is getting into hard material without the habitual
+intensity to get back *out* — stuck partway through something, in a state that
+hurts you and the people around you. His conclusion is not "push harder." It is
+"keep reserve capacity": enough flexibility in your life to dial intensity up
+when you hit a harmful state, up to isolating for the hours or days it takes to
+work back out to something better. Lightness is the right default for every
+ordinary session; the reserve is for escape, never for progress. He is also blunt
+that committed practice is "whole-self demanding" — a background job of the mind
+that does not switch off on days off — which is worth knowing before you commit
+rather than after. (He flags the evidence behind this as thin — "we don't have
+enough data yet" — and it is written mostly for people going all the way; a light
+practice woven into a full life carries correspondingly less of the risk.)
+
 ## A few more true things
+
+**Powerful techniques leave processes running.** If you also use strong tools from
+elsewhere — circling, somatic experiencing, intensive noting — know their
+[failure signature](https://meditationbook.page/#no-one-gets-pixel-perfect-possibilities).
+They produce real effects unlike anything else; Mark is grateful they exist. But
+they trade local against global:
+
+> When someone does any sort of reaching, pushing, forcing, scraping the bottom,
+> and then sort of pivots to doing something else, in the next moment, without
+> "cleaning up," without "taking one's foot off the gas" — that reaching... tends
+> to still be operative, in the place that the person just was.
+
+A grabby process gets left behind, running mindlessly in the background, dragging
+things around; used unreflectively, these techniques can pull existing knots
+tighter — harder to undo later, tending toward rigidity and suppression. The trap
+is that the early results are real — new degrees of freedom, quick wins — and the
+good part is exactly what masks the accumulating mess. The fix is not avoidance
+but closing out: take your foot off the gas before you pivot, and clean up after
+the technique the way you would after the practice itself.
+
+**Feeling "purified" is a result, not a method.** Classical framings treat
+practice as excavating purifications, one load of psychological debris at a time.
+Mark [inverts this](https://meditationbook.page/#mark-s-approximate-practice-timeline-summary-highli):
+purification is a mediate-to-long-run result, and not even a lead indicator —
+
+> If a bunch of seeming "purification" is happening, there's no guarantee that
+> you're not just somehow winding yourself up in a way that has to almost all be
+> redone later.
+
+What you are actually doing is tacit global problem-solving through local
+operations, and like a tower of Hanoi, a step forward can turn out to have been a
+step back — recoverably, though at real cost in time. So do not optimize for the
+feeling of getting cleaner. The done-condition is the opposite of
+high-maintenance: ever more of the thing, and of the process itself, takes care of
+itself, costlessly. Anything you have to make stick is not the thing.
 
 **There is no general equanimity.** It is [lock-and-key](https://meditationbook.page/#equanimity-no-such-thing-and-lock-and-key-stuff) —
 resolving something needs three matched pieces: the thing, its inverse operation,

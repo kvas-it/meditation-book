@@ -49,6 +49,16 @@ intention, and the behavior; only behavior is the live ethical object, and the
 question is whether exploring the first three actually raises the risk of the
 fourth. A desire is "there for a reason... until it's not, if ever."
 
+The mechanism under this move is worth having explicitly, because it powers half
+the repertoire. Patterns change only while re-evoked — redo-to-undo — and
+[rejection prevents the redo](https://meditationbook.page/#renunciation-quibbles-and-other-things-draft-needs-).
+Wanting to not-want something is a second desire, not the removal of the first;
+you want what you want until you don't. This is Mark's case against renunciation
+as a stance — it tends toward "constraint, twists, tangles, fixedness... a
+self-battle" — while temporary, chosen refraining stays fine, and is sometimes the
+only safe move. One recursion to keep: if rejecting happens anyway, accept the
+rejection too, or you fixate that instead.
+
 ## When pushing-away has become a strategy, watch for the masquerade
 
 Pushing experience away is fine and necessary in ordinary life. As a *meditative*
@@ -110,12 +120,11 @@ when in doubt, is *less*.
 
 Suspect that any inner move you make is partly
 [superstitious](https://meditationbook.page/#superstitious-meditation-muscle-tension-and-will) —
-ritual with a lot of extra that is not doing the work, and a major source of
-tension. The repertoire move is to keep the will feely and modulatory: will
-something briefly, error-check as the feedback comes in, and drop it once it is
-done or seen to be a problem. Pair it with the asking-versus-telling question from
-Part III — can the part you are addressing safely say no, and can you safely hear
-it?
+Skinner-pigeon ritual, motion that comes along for the ride without doing the
+work, and a major source of tension. The discipline against it is the one from
+Part III: keep the will light and modulatory, and keep asking whether the part you
+are addressing can safely say no. The repertoire version is only the reminder to
+run that check *during* practice, on moves that feel too small to question.
 
 ## When you are stuck in your head, use the head to get out
 

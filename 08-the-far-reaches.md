@@ -93,6 +93,13 @@ at every scale, where even a coalesced will is doing local operations; and under
 the gears, emptiness, so that they are pixel-perfect precise and "shimmery, flickery,
 nebulous, no such thing as gears" at once.
 
+This comfort has a caution for a twin, and the two should be held together: a
+*local win* is not automatically a global one. A powerful technique can make a
+little rainbow in one corner while quietly warping what lies outside it — see
+"Powerful techniques leave processes running" in
+[Part VI](06-troubleshooting.md#a-few-more-true-things). Local is where all the
+effectiveness lives; it is also where all the collateral damage starts.
+
 ## "That won't work" — and why that is not despair
 
 A late stage Mark describes as a kind of nihilism: realizing, at deeper and deeper

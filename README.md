@@ -37,7 +37,10 @@ you throughout as the final arbiter of what is true for you.
 
 ## How to read it
 
-**Parts I–VI are the spine.** Read them in order, once:
+**Parts I–VI are the spine.** Read Parts I–IV in order, once. Parts V and VI are
+reference: skim them so you know what is there, then return when the situation or
+the symptom shows up. One exception — read the safety entries in Part VI ("Is this
+actually dangerous?") before you sit long or go deep.
 
 1. [What the practice is](01-why-bother.md)
 2. [The model](02-the-model.md) — what is mechanically going on
