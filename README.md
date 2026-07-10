@@ -1,8 +1,9 @@
-# Wayfinding — a practitioner's guide
+# Wayfinding — manual to the manual
 
-*Working title. A reader's guide to Mark's [*Meditation from Cold Start to
-Complete Mastery*](https://meditationbook.page/) — "Global Wayfinding
-Meditation."*
+A guide to Mark's [Meditation from Cold Start to Complete Mastery:
+a Manual of Global Wayfinding Meditation](https://meditationbook.page/).
+Writing by [Claude Code](https://code.claude.com/), direction and review by
+[Vasily](https://github.com/kvas-it/).
 
 ---
 
@@ -16,8 +17,7 @@ gold.
 This guide is that gold, re-sequenced — one practice, stated once and in the order
 you would want to learn it: the model first, then the stance every technique
 depends on, then the practice itself, then the moves and the troubleshooting you
-return to. It is written for someone who has sat before and who thinks in
-mechanisms.
+return to. 
 
 It does not replace the original; it opens onto it. Every claim links back to its
 section at [meditationbook.page](https://meditationbook.page/), so when something
@@ -28,12 +28,32 @@ overclaims — flagged rather than smoothed over (see
 [Appendix A](appendix-a-what-to-trust.md)). What it keeps: the method, and Mark's
 own phrasings wherever they beat ours, set as quotes.
 
+Some parts still read a like riddles, but it's often hard to put the original's
+stream of consciousness into precise words, and perhaps impossible without
+losing some load bearing parts. Claude did its best and Vasily often just let
+it be, with the hope that holding the riddle will be useful.
+
 ## Who it's for
 
 You have meditated some. Perhaps you have hit a wall, or a strange state, or simply
 suspect there is more structure here than "watch the breath and wait." You would
 rather have a model you can test than a lineage you must trust. The guide treats
 you throughout as the final arbiter of what is true for you.
+
+One caution about the guide's shape, inherited from the original: it is
+almost entirely about *how* to practice — the stance, the adjustments, the
+calibration — and says rather little about *what* to do, in the
+sit-down-and-do-this sense. For an experienced meditator that is the treasure: a
+set of corrections you can fold into a practice you already have. If you have
+never practiced, it can be disorienting — you will keep waiting for the
+instruction that says "now do this for ten minutes," and the nearest thing to it
+is the worked example in [Part IV](04-the-core-practice.md). Start there if you
+need a concrete anchor, and consider Mark's own
+[quick start guide](https://meditationbook.page/#quick-start-guide) for a colder
+start. The imbalance is deliberate, and Part I explains it: the practice has no
+fixed goal to hand you, and its conclusions do not survive being handed over
+anyway — so the honest thing a guide can transmit is the *how*, and the *what*
+is yours to discover.
 
 ## How to read it
 
@@ -60,18 +80,3 @@ And the appendices, for reference:
 - [A — What to trust](appendix-a-what-to-trust.md): solid, plausible, or skip
 - [B — Off the cushion](appendix-b-off-the-cushion.md): wayfinding in relationships
 - [C — Source map](appendix-c-source-map.md): every section, linked to the original
-
-## A word on trust
-
-Mark is right about a great deal and overconfident about some of it. The guide says
-which is which as it goes, lightly, so the calibration does not crowd the
-instruction. [Appendix A](appendix-a-what-to-trust.md) gathers it in one place.
-
-## The source
-
-The original is by "Mark," who writes anonymously, at
-[meditationbook.page](https://meditationbook.page/). This guide is an independent
-distillation, neither affiliated with nor endorsed by him. Where it quotes him the
-words are his; where it explains, the framing — and any error introduced in
-compression — is ours. If a passage here changes how you sit, read his original on
-it before trusting the gloss.
