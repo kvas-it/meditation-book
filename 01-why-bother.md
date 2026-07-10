@@ -27,6 +27,17 @@ grow some concentration. But the capacity is always in service of a particular
 problem, never banked as free-floating fitness, and the moment you train it for its
 own sake you have begun to go wrong. Part II says why.
 
+The strength-training model has a subtler grip than it first appears. One of
+Mark's interlocutors spent [fifty to a hundred hours](https://meditationbook.page/#but-is-it-meditation-a-dialogue-between-j-and-mark)
+trying to fit this practice into the shape of his old one: first build the
+instrument — stable attention, a perceptive eye — then turn it on reality, with no
+meaningful progress counted until the moment of insight. He had pictured
+stream-entry as a single belief toggling from off to on, preceded by no updates of
+significance. There is no instrument to build. The mind gets better, and more
+liveable, all along the way; nothing waits on a toggle. His reaction on seeing
+it — "what a relieving update" — is the right one, and worth having in advance
+rather than a hundred hours in.
+
 ## You remain the final arbiter
 
 Mark's front-door creed makes a strong claim and then hands you the keys. Objective
@@ -50,6 +61,30 @@ observing. Which one, you often cannot yet say. Either way the signal tracks
 something real, and is worth following rather than overriding. Held loosely, this
 is the most useful orientation in the practice. Held as doctrine it curdles, a turn
 Appendix A returns to.
+
+## An epistemic upgrade, not a knowledge download
+
+What does a practice like this offer someone who cares about knowing things? Not
+hidden facts. Mark is blunt that meditation hands out no stock picks and no
+reactor designs, and calls the omniscience claims of some traditions exactly as
+ridiculous as they sound. What it can offer
+[splits in two](https://meditationbook.page/#meditation-indirectly-discloses-domain-knowledge).
+Truths that hold everywhere and always — the laws of mind, the texture of
+experience — you already hold overwhelming data on; a few years of being alive
+supplied it. Insight there is integration of data already held, not acquisition of
+new facts. And domain knowledge — the particular, contingent kind — meditation
+cannot give you at all. What it improves is the process that generates it:
+
+> good meditation is, over time, like personal science (ultimately effortless,
+> partially-implicit, costless), a bare-metal epistemic upgrade that improves that
+> meta-bootstrapping process of ever more proactive and effective
+> knowledge-seeking.
+
+Science was a civilizational upgrade to how knowledge gets made; this is the
+personal version. You end up experimenting more, faster, with better implicit
+theory and at lower risk. Not omniscience — better poise to catch and use the next
+surprise. (The stronger claim in the same section, intelligence as "99% malleable
+software," is rhetoric; the process-upgrade claim stands without it.)
 
 ## Method over conclusions
 
@@ -97,6 +132,20 @@ particularities released a little at a time. You cannot drive straight to a chos
 end-state; the driving ties you in knots. You go bottom-up instead — pursue what
 you actually want, resolve the conflicts and errors you meet on the way, and drift
 toward the neighborhood of the good.
+
+"Pursue what you actually want" raises an honest question: how do you know what
+that is? Not by reading it off, because there is
+[nothing to read](https://meditationbook.page/#how-to-know-what-you-want) —
+desires are not platonic objects waiting to be discovered. The experience of
+wanting is co-enacted, built in the loop between acting, feeling, and predicting.
+So knowing what you want is a skill, and it runs like everything else here: guess,
+check the guess against your own history ("last time I got this, did I actually
+like it?"), run cheap safe experiments where you can, fall back to playing the
+scenario out in reverie where you cannot. Over time the checking gets less
+analytical and more embodied, and felt desires become, in Mark's phrase,
+"endogenously motivating" — trusted enough to move you without argument.
+Conflicts among them get worked out the same way, and solving one spawns new
+ones as life moves; that is the process working, not failing.
 
 Mark would discard the whole vocabulary of stages and attainments and keep one
 word: *better*.
